@@ -1,0 +1,22 @@
+Line 90 of 174 : 12299489 (time: 10415.527 ms) 
+Line 89 of 174 : 24454954 (time: 12711.038 ms) 
+Line 88 of 174 : 48909908 (time: 17202.865 ms) 
+Line 87 of 174 : 97232579 (time: 26127.775 ms) 
+Line 86 of 174 : 91524797 (time: 37492.689 ms) 
+Line 85 of 174 : 87123158 (time: 45039.202 ms)
+
+
+
+
+
+Line 80 of 174 : 311507856 (time: 191894.078 ms) 
+Line 79 of 174 : 311507856 (time: 292409.896 ms) 
+Line 78 of 174 : 289052641 (time: 382916.988 ms) 
+Line 77 of 174 : 289052641 (time: 459950.23 ms) 
+Line 76 of 174 : 575277927 (time: 705755.955 ms) 
+Line 75 of 174 : 1150555854 (time: 1889578.646 ms) 
+Traceback (most recent call last):
+  File "C:\Users\axelb\Desktop\prog\mystuff\AoC\2026\day_11_best.py", line 126, in <module>
+    new_ids = set.union(set(ids_l[index1:]))
+                        ~~~^^^^^^^^^^^^^^^^
+MemoryError

@@ -1,4 +1,5 @@
 import sys
+import time
 
 sys.setrecursionlimit(10000)
 
@@ -28,7 +29,8 @@ def find_home(maze,x,y,last_x,last_y) :
         return min(up, down, left, right)
   
 
-with open("i_10_p","r") as file : 
+with open("i_10","r") as file : 
+    begin = time.time()
     maze_string = file.readlines()
     mazes = []
     new_maze = True
@@ -61,7 +63,7 @@ with open("i_10_p","r") as file :
     
 print(total_path1)
 print(acc)
-
+print(f"(time: {round((time.time() - begin)*10**3,3)} ms) ")
 
 def find_home_2(maze_setup) :
     maze    = maze_setup[0]
@@ -167,7 +169,7 @@ def find_home_2(maze_setup) :
         find_home_2([maze, new_xs, new_ys, new_last_xs, new_last_ys, current_value + 1, best_values, so_far_best, max_value])
 
 
-with open("i_10_p","r") as file : 
+with open("i_10","r") as file : 
     maze_string = file.readlines()
     mazes = []
     new_maze = True
@@ -216,7 +218,7 @@ with open("i_10_p","r") as file :
         find_home_2(maze_setup)
         path = best_values.get(tuple(shelter_loc[0] + shelter_loc[1]),-1)
         print(path)
-            
+        print(f"(time: {round((time.time() - begin)*10**3,3)} ms) ")
         total_path2.append(path)
     acc = 1
     for value in total_path2 :
@@ -224,3 +226,6 @@ with open("i_10_p","r") as file :
 
 print(total_path2)
 print(acc)
+
+
+# Best Path Part 2: [30, ]
